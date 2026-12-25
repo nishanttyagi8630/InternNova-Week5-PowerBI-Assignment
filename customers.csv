@@ -1,0 +1,53 @@
+Customer_ID,Customer_Name,City,Region,Segment
+C1001,Neha Sharma,Patna,East,Consumer
+C1002,Sneha Gupta,Patna,East,Consumer
+C1003,Swati Verma,Chennai,South,Consumer
+C1004,Aarav Verma,Jaipur,North,Consumer
+C1005,  Meera Sharma  ,Hyderabad,South,Consumer
+C1006,Swati Joshi,Jaipur,North,Consumer
+C1007,Rahul Sharma,Lucknow,North,Corporate
+C1008,Siddharth Patel,Lucknow,North,Consumer
+C1009,Siddharth Verma,Noida,North,Consumer
+C1010,Kavita Kumar,Chennai,South,Consumer
+C1011,Priya Yadav,Hyderabad,South,Consumer
+C1012,Amit Verma,Hyderabad,South,Consumer
+C1013,Meera Kumar,Chennai,South,Consumer
+C1014,Rohan Sharma,Kolkata,East,Consumer
+C1015,Pooja Verma,Jaipur,North,Home Office
+C1016,Amit Patel,Bengaluru,South,Corporate
+C1017,Kavita Gupta,Pune,West,Consumer
+C1018,Rahul Verma,Chennai,South,Corporate
+C1019,Swati Singh,Lucknow,North,Consumer
+C1020,Rahul Mishra,Jaipur,North,Corporate
+C1021,Priya Singh,Delhi,North,Home Office
+C1022,Amit Patel,Noida,North,Consumer
+C1023,Deepak Kumar,Jaipur,North,Corporate
+C1024,Amit Yadav,Lucknow,North,Consumer
+C1025,Sneha Mishra,Hyderabad,South,Consumer
+C1026,Deepak Joshi,Chennai,South,Consumer
+C1027,Sneha Gupta,Hyderabad,South,Consumer
+C1028,Priya Verma,Lucknow,North,Corporate
+C1029,Divya Agarwal,Noida,North,Consumer
+C1030,Meera Yadav,Hyderabad,South,Consumer
+C1031,Swati Sharma,Kolkata,East,Corporate
+C1032,Swati Patel,Kolkata,East,Consumer
+C1033,Pooja Joshi,Lucknow,North,Consumer
+C1034,Rahul Mishra,Lucknow,North,Corporate
+C1035,Neha Patel,Kolkata,East,Corporate
+C1036,Karan Gupta,Pune,West,Corporate
+C1037,Swati Mishra,Delhi,North,Corporate
+C1038,Ritu Sharma,Noida,North,Home Office
+C1039,Pooja Singh,Delhi,North,Consumer
+C1040,Deepak Verma,Noida,North,Corporate
+C1041,Rohan Mishra,Lucknow,North,Consumer
+C1042,Ritu Mishra,Lucknow,North,Consumer
+C1043,Meera Joshi,Jaipur,North,Home Office
+C1044,Karan Patel,Ahmedabad,West,Home Office
+C1045,Kavita Yadav,Hyderabad,South,Consumer
+C1046,Sneha Singh,Noida,North,Consumer
+C1047,Deepak Mishra,Jaipur,North,Corporate
+C1048,Aarav Verma,Patna,East,Corporate
+C1049,Sneha Verma,Delhi,North,Home Office
+C1050,Rohan Mishra,Jaipur,North,Consumer
+C1001,Neha Sharma,Patna,East,Consumer
+C1011,Priya Yadav,Hyderabad,South,Consumer

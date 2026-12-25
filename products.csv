@@ -1,0 +1,17 @@
+Product_ID,Product_Name,Category,Sub_Category,Unit_Cost,Unit_Price
+P101,Wireless Mouse,Electronics,Accessories,450,799
+P102,Mechanical Keyboard,Electronics,Accessories,1400,2499
+P103,USB-C Hub,Electronics,Accessories,650,1199
+P104,24-Inch Monitor,Electronics,Displays,7200,10999
+P105,Noise Cancelling Headphones,Electronics,Audio,2100,3499
+P106,Ergonomic Office Chair,Furniture,Seating,4800,7999
+P107,Wooden Study Desk,Furniture,Tables,5500,8999
+P108,LED Desk Lamp,Furniture,Lighting,380,699
+P109,Bookshelf Rack,Furniture,Storage,1900,3299
+P110,A4 Copier Paper Pack,Office Supplies,Paper,180,320
+P111,Gel Pen Box (10 pcs),Office Supplies,Writing,75,150
+P112,Spiral Notebook Set,Office Supplies,Paper,140,260
+P113,Desktop Organizer,Office Supplies,Storage,290,549
+P114,Whiteboard Marker Pack,Office Supplies,Writing,95,180
+P115,Laptop Stand Aluminum,Electronics,Accessories,520,999
+P103,USB-C Hub,Electronics,Accessories,650,1199
